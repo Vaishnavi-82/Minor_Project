@@ -1,0 +1,7 @@
+flask
+tensorflow
+numpy
+matplotlib
+scikit-learn
+pillow
+werkzeug
